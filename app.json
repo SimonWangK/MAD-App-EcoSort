@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "EcoSort MAD3",
+    "slug": "ecosort-mad3",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": ["**/*"],
+    "ios": { "supportsTablet": true },
+    "android": { "adaptiveIcon": { "backgroundColor": "#F7F7F2" } },
+    "web": { "bundler": "metro" }
+  }
+}
